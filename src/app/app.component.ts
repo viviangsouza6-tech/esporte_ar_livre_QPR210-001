@@ -5,7 +5,7 @@ import { MenucomponenteComponent } from './componente/menucomponente/menucompone
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, MenucomponenteComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
