@@ -3,7 +3,6 @@ import { Routes } from '@angular/router';
 import { AtletaComponenteComponent } from './componente/atleta-componente/atleta-componente.component';
 import { HomecomponenteComponent } from './componente/homecomponente/homecomponente.component';
 import { CadastoCorridaComponent } from './componente/cadasto-corrida/cadasto-corrida.component';
-
 export const routes: Routes = [
 
     {
