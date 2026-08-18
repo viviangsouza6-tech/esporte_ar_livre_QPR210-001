@@ -21,7 +21,7 @@ export class AtletaComponenteComponent {
   cidade = ''
   uf =''
 //DECLARACAO DO CONSTRUCTOR
-constructor(private atletaServise:AtletaServiceService){}
+constructor(private atletaService:AtletaServiceService){}
 //DECLARAÇÃO DE FUNÇÕES
 exibirDados(){
   console.log(
@@ -42,19 +42,30 @@ LimparDados(){
 
 salvar(){
   const atleta = new Atleta()
-  atleta.nome =this.nome 
-  atleta.cpf =  this.cpf
+  atleta.nome = this.nome
+  atleta.cpf = this.cpf
   atleta.sexo = this.sexo
-  atleta. cep =this. cep
+  atleta.cep = this.cep
   atleta.rualogradouro = this.rualogradouro
   atleta.bairro = this.bairro
-  atleta. cidade =  this. cidade
-  atleta. uf = this. uf
-   
-  this.atletaServise.adicionarAtleta(atleta)
-  this.LimparDados()
-  this.atletaServise.listarAtleta
+  atleta.cidade = this.cidade
+  atleta.uf  = this.uf
+  
+  this.atletaService.adicionarAtleta(atleta)
+  .subscribe({
+    next: (resposta)=>{
+      console.log( resposta)
+    },
+    error:(msgErro)=>{
+      console.log( msgErro)
+    }
+  })
+  
+  this.LimparDados()   
 
+  this.atletaService.listarAtletas()
+  
 }
+
 
 }
