@@ -1,18 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { AtletaComponenteComponent } from './atleta-componente.component';
-
-describe('AtletaComponenteComponent', () => {
-  let component: AtletaComponenteComponent;
-  let fixture: ComponentFixture<AtletaComponenteComponent>;
+import { AtletaComponentComponent } from './atleta-componente.component';
+describe('AtletaComponenteComponente', () => {
+  let component:AtletaComponentComponent;
+  let fixture: ComponentFixture<AtletaComponentComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [AtletaComponenteComponent]
+      imports: [AtletaComponentComponent]
     })
     .compileComponents();
     
-    fixture = TestBed.createComponent(AtletaComponenteComponent);
+    fixture = TestBed.createComponent(AtletaComponentComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
