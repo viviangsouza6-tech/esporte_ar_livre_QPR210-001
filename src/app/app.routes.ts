@@ -1,9 +1,11 @@
 import { Routes } from '@angular/router';
 
-import { AtletaComponenteComponent } from './componente/atleta-componente/atleta-componente.component';
+import { AtletaComponentComponent} from './componente/atleta-componente/atleta-componente.component';
 import { HomecomponenteComponent } from './componente/homecomponente/homecomponente.component';
 import { CadastoCorridaComponent } from './componente/cadasto-corrida/cadasto-corrida.component';
 import { AtletaListComponent } from './componente/atleta-list/atleta-list.component';
+import { Component } from '@angular/core';
+import { CorridalistComponent } from './componente/corrida-list/corrida-list.component';
 export const routes: Routes = [
 
     {
@@ -19,7 +21,7 @@ export const routes: Routes = [
     
     {
         path:"cadastroAtleta",
-        component:AtletaComponenteComponent 
+        component:AtletaComponentComponent
     },
 
     {
@@ -31,6 +33,13 @@ export const routes: Routes = [
     {
         path:"listAtleta",
         component: AtletaListComponent,
+    },
+    {
+        path: "CorridalistComponent",
+        component:CorridalistComponent
+    
     }
+   
+
 
 ];
