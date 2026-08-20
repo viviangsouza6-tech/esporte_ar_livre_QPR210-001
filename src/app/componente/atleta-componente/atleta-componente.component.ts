@@ -9,8 +9,8 @@ import { Atleta } from '../../models/Atleta';
   selector: 'app-atleta-component',
   standalone: true,
   imports: [FormsModule],
-  templateUrl: './atleta-component.component.html',
-  styleUrl: './atleta-component.component.css'
+  templateUrl: './atleta-componente.component.html',
+  styleUrl: './atleta-componente.component.css'
 })
 
 export class AtletaComponentComponent {

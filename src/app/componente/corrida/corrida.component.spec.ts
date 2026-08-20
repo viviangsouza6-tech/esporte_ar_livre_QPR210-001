@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { CorridalistComponent } from './corrida-list.component';
+import { CorridaComponent } from './corrida.component';
 
-describe('CorridalistComponent', () => {
-  let component: CorridalistComponent;
-  let fixture: ComponentFixture<CorridalistComponent>;
+describe('CorridaComponent', () => {
+  let component: CorridaComponent;
+  let fixture: ComponentFixture<CorridaComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [CorridalistComponent]
+      imports: [CorridaComponent]
     })
     .compileComponents();
     
-    fixture = TestBed.createComponent(CorridalistComponent);
+    fixture = TestBed.createComponent(CorridaComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

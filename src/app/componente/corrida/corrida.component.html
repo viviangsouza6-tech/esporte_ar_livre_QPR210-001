@@ -1,0 +1,58 @@
+<section id="corrida">
+
+    <h2>Corridas Disponíveis</h2>
+
+    <div id="corridas">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Descrição</th>
+                    <th>Data</th>
+                    <th>Distâncias</th>
+                    <th>Ação</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr *ngFor="let corrida of corridas">
+
+                    <td>
+                        {{ corrida.descricao }}
+                    </td>
+
+                    <td>
+                        {{ corrida.data }}
+                    </td>
+
+                    <td>
+                        <span *ngIf="corrida.distancia5">5 km</span>
+                        <span *ngIf="corrida.distancia10">10 km</span>
+                        <span *ngIf="corrida.distancia25">25 km</span>
+                    </td>
+
+                    <td>
+                        <button type="button">
+                            Participar
+                        </button>
+                    </td>
+
+                </tr>
+
+                <tr *ngIf="corridas.length === 0">
+
+                    <td colspan="4">
+                        Nenhuma corrida cadastrada.
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
