@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { CorridaServiceService } from '../../service/corrida-service.service';
 import { Corrida } from '../../models/Corrida';
+import { InscricaoComponent } from '../inscricao/inscricao.component';
 
 @Component({
   selector: 'app-corrida-component',

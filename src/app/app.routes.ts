@@ -5,6 +5,7 @@ import { HomecomponenteComponent } from './componente/homecomponente/homecompone
 import { CadastoCorridaComponent } from './componente/cadasto-corrida/cadasto-corrida.component';
 import { AtletaListComponent } from './componente/atleta-list/atleta-list.component';
 import { CorridaComponentComponent } from './componente/corrida/corrida.component';
+import { InscricaoComponent } from './componente/inscricao/inscricao.component';
 
 export const routes: Routes = [
 
@@ -38,6 +39,11 @@ export const routes: Routes = [
         path: "corridas",
         component: CorridaComponentComponent
     
+    },
+    {
+        path: "InscricaoComponent",
+        component: InscricaoComponent
+
     }
    
 
